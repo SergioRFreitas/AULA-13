@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ - Meu Curso</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container mt-5">
+      <h1>Perguntas Frequentes</h1>
+      <p class="lead">Tire suas dúvidas sobre nosso curso</p>
+
+
+      <div class="accordion" id="faqAccordion">
+
+
+        <div class="accordion-item">
+          <!-- cabeçalho (Botão) -->
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1">
+              <strong>O que vou aprender no curso?</strong>
+            </button>
+          </h2>
+
+          <div id="pergunta1" class="accordion-collapsed collapsed show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Você vai aprender HTML, CSS, Bootstrap, Git e GitHub. Ao final,
+              terá um portfólio completo online!
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#pergunta2">
+              <strong>Quanto tempo dura o curso?</strong>
+            </button>
+          </h2>
+
+          <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              O curso tem 18 aulas de 2h30 cada, totalizando 45 horas de conteúdo prático.
+            </div>
+          </div>
+        </div>
+        
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"  data-bs-target="#pergunta3">
+              <strong>Qual o valor do curso?</strong>
+            </button>
+          </h2>
+
+          <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              O curso é <strong>100% GRATUITO</strong> e não cobramos nada, nem certificado.
+            </div>
+          </div>
+        </div>
+        
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pergunta4">
+              <strong>Tem certificado?</strong>
+            </button>
+          </h2>
+          
+          <div id="pergunta4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Sim! Ao completar o curso e o projeto final, você recebe certificado de conclusão reconhecido.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
